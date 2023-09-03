@@ -1,3 +1,10 @@
+To use mathematical operations:
+
+1, press the first number, like:
+
+1 2 3
+2, then the function you want to use:
+
 The + sign
 
 is used to add numbers 
@@ -13,3 +20,12 @@ is used to divide numbers
 ‏The * sign
 
 is used to multiply numbers
+
+3, then the second number. 
+
+(If there are more than two numbers, you can add)
+
+4, finally press result button = and the result will appear on the screen.
+
+5, to reset press AC
+
