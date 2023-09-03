@@ -29,3 +29,8 @@ is used to multiply numbers
 
 5, to reset press AC
 
+<div align="left">  
+ <a href="https://www.youtube.com/watch?v=https://youtu.be/63dtEaLyrVs?si=GNC499yJGUsq2VuS">  
+  <img src="https://img.youtube.com/vi/https://youtu.be/63dtEaLyrVs?si=GNC499yJGUsq2VuS/0.jpg" style="width:100%;">  
+ </a>  
+</div>
